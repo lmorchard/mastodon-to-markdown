@@ -1,3 +1,13 @@
+> **Superseded — kept for historical reference.**
+> This tool's functionality was consolidated into
+> **[me-to-markdown](https://github.com/lmorchard/me-to-markdown)**, which now
+> builds all six sources (Mastodon, Linkding, GitHub, Spotify, YouTube, Pocket
+> Casts) directly into a single self-contained Go binary with a local SQLite
+> cache — no per-source subprocess tools. This repository is no longer
+> maintained; use `me-to-markdown` instead.
+
+---
+
 # mastodon-to-markdown
 
 Export your Mastodon posts to markdown for blog post creation and content curation.
